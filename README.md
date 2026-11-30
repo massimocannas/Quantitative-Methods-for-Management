@@ -13,7 +13,8 @@ Students are expected to upload their group assignments / project materials in t
 - `group-.../`
 
 
-To create the group folder use the "add file" button to upload your first file; you can also upload an entire folder at once. Use clear and descriptive file names. Each folder should contain at least:
+To create the group folder use the "add file" button to upload your first file; you can also upload an entire folder at once.
+Use clear and descriptive file names. Each folder should contain at least:
 
 - `a pdf with the list of group participants, the title of the project and a brief description of objectives, methods and references/`
 - `R/python script and dataset (or link to)/`
