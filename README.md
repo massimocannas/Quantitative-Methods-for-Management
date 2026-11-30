@@ -9,7 +9,6 @@ Students are expected to upload their group assignments / project materials in t
 
 - `group-01_project-title-1/`
 - `group-02_project-title-2/`
-- `group-03_title project-title-3/`
 - `group-.../`
 
 
