@@ -1,0 +1,21 @@
+Parameter,Value,Type,Source
+Certificate_Price,976.53,Market data,"Borsa Italiana, daily price chart, 17/12/2026"
+Certificate_Issue_Price,1000,Contractual data,KID
+Certificate_Initial_Reference,8.0636,Contractual data,KID
+Certificate_Barrier,0.6,Contractual data,KID
+Certificate_Bonus_Cap,1.0104,Contractual data,KID
+Certificate_Plus_Amount,10.4,Contractual data,KID
+Certificate_Plus_Remaining,9,Contractual data,KID (payment dates after 17/12/2026)
+Certificate_Maturity,2029-05-30,Contractual data,KID
+BTP_Price,98.76,Market data,"Borsa Italiana, daily price chart 17/12/2026"
+BTP_Nominal,100,Contractual data,Borsa Italiana / MEF
+BTP_Annual_Coupon_Rate,0.028,Contractual data,Borsa Italiana / MEF
+BTP_Coupons_Per_Year,2,Contractual data,Borsa Italiana / MEF
+BTP_Maturity,2029-06-15,Contractual data,Borsa Italiana / MEF
+BTP_Accrued_Interest,0.046153846,Contractual data,Calculated: 1.40 × days / 182 (settlement 21/12/2026)
+Enel_Price,9.991,Market data,"Borsa Italiana, daily price chart, 17/12/2026"
+Enel_Dividend_Future,0.245,Project assumption,"Announced interim dividend (ex-date 18/01/2027, Borsa Italiana), held constant for later payments"
+Enel_Dividends_Remaining,5,Project assumption,"Semiannual payment pattern (Jan/Jul), Enel dividend history; Jan 2027–Jan 2029"
+Initial_Capital,10000,Project assumption,"Same capital for all three investments, to make them comparable"
+Start_Date,2026-12-17,Project assumption,Purchase date; market prices of this day are used
+End_Date,2029-06-15,Project assumption,BTP maturity date; common horizon for comparing the three investments
